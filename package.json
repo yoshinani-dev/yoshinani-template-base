@@ -10,7 +10,8 @@
     "format": "biome format --write .",
     "test": "turbo test",
     "test:ci": "turbo test:ci",
-    "verify": "pnpm --filter @repo/ui exec playwright install chromium && pnpm check:ci && pnpm test:ci",
+    "verify": "pnpm check:ci && pnpm test:ci",
+    "verify:ui": "pnpm --filter @repo/ui exec playwright install chromium && pnpm --filter @repo/ui test:storybook",
     "verify:full": "pnpm run verify && pnpm build",
     "prepare": "git config core.hooksPath .githooks || true"
   },
