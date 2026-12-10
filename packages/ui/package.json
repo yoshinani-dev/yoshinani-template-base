@@ -11,7 +11,7 @@
     "build-storybook": "storybook build",
     "chromatic": "npx chromatic",
     "test": "vitest",
-    "test:ci": "vitest run"
+    "test:storybook": "vitest run"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.2",
